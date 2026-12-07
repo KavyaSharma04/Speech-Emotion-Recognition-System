@@ -1,3 +1,19 @@
+## Project Type
+
+**This was a collaborative group project** developed as part of our academic coursework. We worked together on the design, development, implementation, and evaluation of the Speech Emotion Recognition System.</WriteBlock>
+
+### Update GitHub
+
+After adding this to README.md in Antigravity, run:
+
+```bash
+git add README.md
+git commit -m "Update README with group project acknowledgment"
+git push
+```
+
+Your GitHub README will be updated.
+
 # VoxEmo: Speech & Multimodal Emotion Recognition (SER)
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
